@@ -301,6 +301,128 @@ main {
     display: none;
 }
 
+/* testimonials carrosuel */
+
+
+.testimonials {
+    min-height: 500px;
+    padding: 50px 8%;
+    background: linear-gradient(120deg, #172622, #101522 55%);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.carousel-controls {
+    display: flex;
+    align-items: center;
+}
+
+.arrow-set {
+    display: none;
+    gap: 16px;
+}
+
+/* Default: first testimonial */
+
+.testimonials:not(:has(.testimonial:target)) .arrows-1 {
+    display: flex;
+}
+
+/* Show controls according to selected card */
+
+.testimonials:has(#testimonial-1:target) .arrows-1,
+.testimonials:has(#testimonial-2:target) .arrows-2,
+.testimonials:has(#testimonial-3:target) .arrows-3 {
+    display: flex;
+}
+
+.arrow-set a {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 26px;
+    transition: background 0.3s;
+}
+
+.arrow-set .prev {
+    background: #253044;
+    color: #929baa;
+}
+
+.arrow-set .next {
+    background: #d4ff78;
+    color: #172018;
+}
+
+/* CAROUSEL */
+
+.testimonial-container {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.testimonial-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* CARDS */
+
+.testimonial {
+    flex: 0 0 40%;
+    min-width: 300px;
+    padding: 32px;
+    border-radius: 24px;
+    background: #253044;
+    color: #ddd;
+    scroll-snap-align: start;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* DEFAULT ACTIVE CARD */
+
+.testimonials:not(:has(.testimonial:target)) #testimonial-1 {
+    background: #d4ff78;
+    color: #172018;
+}
+
+/* SELECTED CARD */
+
+.testimonial:target,
+.testimonial:target p {
+    background: #d4ff78;
+    color: #172018;
+}
+
+/* USER */
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.user img {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
 /* Responsive */
 @media (max-width: 768px) {
     nav {
@@ -335,5 +457,29 @@ main {
     .section-container {
         grid-template-columns: 1fr;
         gap: 1rem;
+    }
+
+    .testimonials {
+        padding: 40px 5%;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .section-header h1 {
+        font-size: 28px;
+    }
+
+    .arrow-set a {
+        width: 48px;
+        height: 48px;
+    }
+
+    .testimonial {
+        flex: 0 0 85%;
+        min-width: 0;
     }
 }
