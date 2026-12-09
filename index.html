@@ -11,10 +11,10 @@
 <body>
     <header id="home">
         <nav>
-            <h2 class="logo">Valhalla</h2>
-            <ul>
+            <h2 class="logo">Val<span class="text-accent">halla</span></h2>
+            <ul class="nav-links">
                 <li>
-                    <a href="#home">Inicio</a>
+                    <a href="#home" class="active">Inicio</a>
                 </li>
                 <li>
                     <a href="#about">Nosotros</a>
@@ -35,20 +35,20 @@
     <main>
 
         <section id="hero">
-            <h1><span>Soluciones inteligentes para hacer crecer</span> tu negocio en
+            <h1><span class="text-accent">Soluciones inteligentes para hacer crecer</span> tu negocio en
                 línea</h1>
             <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
                 ayudamos a lanzar software confiable.</p>
 
-            <form>
+            <form class="newsletter">
                 <input type="email" placeholder="tucorreo@example.com">
-                <button>Suscribirme</button>
+                <button class="button">Suscribirme</button>
             </form>
 
         </section>
 
-        <section id="about">
-            <article>
+        <section id="about" class="section-container">
+            <article class="info">
                 <span class="badge">Nosotros</span>
                 <h2>El mejor lugar para auditar tu software</h2>
                 <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
@@ -63,36 +63,63 @@
 
         </section>
 
-        <section id="services">
-            <article>
+        <section id="services" class="section-container">
+            <article class="info">
                 <span class="badge">Cómo funciona</span>
                 <h2>compañamos a equipos en toda Latinoamérica</h2>
                 <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
                     mientras crecen.</p>
             </article>
             <article>
-                <div>
-                    <div>
-                        icono
+                <div class="service-item">
+                    <div class="circle-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-activity preview-icon">
+                            <path
+                                d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" />
+                        </svg>
                     </div>
-                    <h3>Publicación</h3>
-                    <p>Planea, revisa y publica cada versión con controles de calidad
-                        automáticos.</p>
+                    <div>
+                        <h3>Publicación</h3>
+                        <p>Planea, revisa y publica cada versión con controles de calidad
+                            automáticos.</p>
+                    </div>
                 </div>
-                <div>
-                    <div>
-                        icono
+                <div class="service-item">
+                    <div class="circle-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-clock-3 preview-icon">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 6v6h4" />
+                        </svg>
                     </div>
-                    <h3>Analítica</h3>
-                    <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                    <div>
+                        <h3>Analítica</h3>
+                        <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                    </div>
                 </div>
-                <div>
-                    <div>
-                        icono
+                <div class="service-item">
+                    <div class="circle-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-component preview-icon">
+                            <path
+                                d="M15.536 11.293a1 1 0 0 0 0 1.414l2.376 2.377a1 1 0 0 0 1.414 0l2.377-2.377a1 1 0 0 0 0-1.414l-2.377-2.377a1 1 0 0 0-1.414 0z" />
+                            <path
+                                d="M2.297 11.293a1 1 0 0 0 0 1.414l2.377 2.377a1 1 0 0 0 1.414 0l2.377-2.377a1 1 0 0 0 0-1.414L6.088 8.916a1 1 0 0 0-1.414 0z" />
+                            <path
+                                d="M8.916 17.912a1 1 0 0 0 0 1.415l2.377 2.376a1 1 0 0 0 1.414 0l2.377-2.376a1 1 0 0 0 0-1.415l-2.377-2.376a1 1 0 0 0-1.414 0z" />
+                            <path
+                                d="M8.916 4.674a1 1 0 0 0 0 1.414l2.377 2.376a1 1 0 0 0 1.414 0l2.377-2.376a1 1 0 0 0 0-1.414l-2.377-2.377a1 1 0 0 0-1.414 0z" />
+                        </svg>
                     </div>
-                    <h3>Acompañamiento</h3>
-                    <p>Un auditor asignado resuelve tus dudas y revisa contigo cada
-                        hallazgo.</p>
+                    <div>
+                        <h3>Acompañamiento</h3>
+                        <p>Un auditor asignado resuelve tus dudas y revisa contigo cada
+                            hallazgo.</p>
+                    </div>
                 </div>
             </article>
 
