@@ -422,6 +422,16 @@ main {
     object-fit: cover;
 }
 
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 2rem 5%;
+    font-size: 14px;
+}
+
 
 /* Responsive */
 @media (max-width: 768px) {
@@ -481,5 +491,11 @@ main {
     .testimonial {
         flex: 0 0 85%;
         min-width: 0;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.2rem;
     }
 }
