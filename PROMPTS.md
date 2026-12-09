@@ -338,6 +338,11 @@ Esta solución funciona en navegadores modernos, pero tiene algunas particularid
 
 **Mi recomendación\:** para tu ejercicio utilizaría esta implementación. Respeta la referencia visual, utiliza las flechas originales, permite recorrer los tres testimonios circularmente y cumple la restricción de no utilizar JavaScript.
 
+## Ayuda en la escritura del README.md
+
+Le pedí a chatgpt que actue como un experto gestor de proyectos, y que me ayude con la redacción de mi archivo README.md, le di la estructura de carpetas, componentes importantes de la landing, contexto del aplicativo, link de githubpages para añadirlo al readme, tecnologías utilizadas y datos del autor y contexto de la prueba.
+
+
 ## Conclusión.
 
 Al momento de usar la IA es importante tener claro lo que esperas conseguir, muchas veces la IA por falta de especificidad o detalle en el promp, o si usamos malas práticas al momento de escribir los promps, suele darnos soluciones que no son lo que esperamos.
