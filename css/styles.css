@@ -232,6 +232,75 @@ main {
     margin-bottom: 1rem;
 }
 
+.faq-container {
+    width: 100%;
+}
+
+.faq-container h2 {
+    margin-bottom: 1rem;
+}
+
+.faq-item {
+    border-top: 2px solid #252d3a;
+}
+
+.faq-item:last-child {
+    border-bottom: 2px solid #252d3a;
+}
+
+
+.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 28px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 18px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-icon {
+    width: 17px;
+    height: 17px;
+    min-width: 17px;
+    border-radius: 50%;
+    background: #d4ff78;
+    position: relative;
+}
+
+.faq-icon::before,
+.faq-icon::after {
+    content: "";
+    position: absolute;
+    background: #172018;
+    border-radius: 2px;
+}
+
+.faq-icon::before {
+    width: 9px;
+    height: 2px;
+    top: 7.5px;
+    left: 4px;
+}
+
+.faq-icon::after {
+    width: 2px;
+    height: 9px;
+    top: 4px;
+    left: 7.5px;
+}
+
+/* Open state */
+
+.faq-item[open] .faq-icon::after {
+    display: none;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     nav {
